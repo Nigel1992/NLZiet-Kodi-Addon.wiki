@@ -4,7 +4,7 @@ Welcome to the official wiki for the NLZiet Kodi Addon! Here you'll find everyth
 
 ## Contents
 - [Getting Started](Getting-Started.md)
-- [Features](Features.md)
+- [Features](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Features)
 - [Known Issues & FAQ](Known-Issues-and-FAQ.md)
 - [Troubleshooting & Fixes](Troubleshooting-and-Fixes.md)
 - [Development & Contributing](Development-and-Contributing.md)
