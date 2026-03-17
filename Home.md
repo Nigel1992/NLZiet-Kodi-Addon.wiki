@@ -3,12 +3,12 @@
 Welcome to the official wiki for the NLZiet Kodi Addon! Here you'll find everything you need to get started, troubleshoot issues, and make the most of the addon.
 
 ## Contents
-- [Getting Started](Getting-Started.md)
+- [Getting Started](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Installation)
 - [Features](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Features)
-- [Known Issues & FAQ](Known-Issues-and-FAQ.md)
-- [Troubleshooting & Fixes](Troubleshooting-and-Fixes.md)
-- [Development & Contributing](Development-and-Contributing.md)
-- [Changelog](Changelog.md)
+- [Known Issues & FAQ](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/FAQ)
+- [Troubleshooting & Fixes](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Troubleshooting)
+- [Development & Contributing](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Contributing)
+- [Changelog](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Changelog)
 
 ---
 
