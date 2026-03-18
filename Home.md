@@ -3,20 +3,24 @@
 Welcome to the official wiki for the NLZiet Kodi Addon! Here you'll find everything you need to get started, troubleshoot issues, and make the most of the addon.
 
 ## Contents
-- [Getting Started](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Installation)
-- [Features](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Features)
-- [Known Issues & FAQ](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/FAQ)
-- [Troubleshooting & Fixes](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Troubleshooting)
-- [Development & Contributing](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Contributing)
-- [Changelog](https://github.com/Nigel1992/NLZiet-Kodi-Addon/wiki/Changelog)
+- [Installation Guide](Installation.md)
+- [Features](Features.md)
+- [FAQ & Known Issues](FAQ.md)
+- [Troubleshooting & Fixes](Troubleshooting.md)
+- [Contributing](Contributing.md)
+- [Changelog](Changelog.md)
 
 ---
 
 ## About
-NLZiet Kodi Addon is an unofficial addon for Kodi that brings NLZiet live TV, series, and movies directly to your Kodi device. It is under active development and some features may be incomplete or broken. Please see the Known Issues & FAQ for more details.
+NLZiet Kodi Addon is an unofficial addon for Kodi that brings NLZiet live TV, series, and movies directly to your Kodi device. It is under active development and some features may be incomplete or broken. Please see the FAQ & Known Issues for more details.
 
 For the latest release and installation instructions, visit the [GitHub Releases page](https://github.com/Nigel1992/NLZiet-Kodi-Addon/releases).
 
 ---
 
-If you have questions, suggestions, or want to report a bug, please open an issue on GitHub or join the discussion in the Kodi forums.
+## 💬 Community
+
+Have questions, want help, or want to chat about features and contributions? Join our friendly Discord — everyone is welcome. Click below to join:
+
+[Join our Discord](https://discord.gg/GHAxWChXpn)
