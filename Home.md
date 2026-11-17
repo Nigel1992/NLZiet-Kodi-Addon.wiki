@@ -5,7 +5,7 @@
 
 [![Latest release](https://img.shields.io/github/v/release/Nigel1992/NLZiet-Kodi-Addon?style=for-the-badge)](https://github.com/Nigel1992/NLZiet-Kodi-Addon/releases/latest)
 [![License](https://img.shields.io/badge/license-CC--BY--NC--4.0-blue?style=for-the-badge)](https://github.com/Nigel1992/NLZiet-Kodi-Addon/blob/master/LICENSE)
-[![Discord](https://img.shields.io/discord/1468295714961494029?color=7289da&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/UbPRh74PzV)
+[![Discord](https://img.shields.io/discord/1468295714961494029?color=7289da&label=Discord&logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/9F2NZuydXT)
 
 ---
 
@@ -52,6 +52,6 @@ See the full [Installation guide](Installation).
 
 Questions, help or feature ideas? Join our Discord:
 
-[![Join Discord](https://img.shields.io/badge/Join%20Discord-7289da?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/UbPRh74PzV)
+[![Join Discord](https://img.shields.io/badge/Join%20Discord-7289da?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9F2NZuydXT)
 
 Bug reports and pull requests: [GitHub Issues](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues).

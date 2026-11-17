@@ -7,4 +7,4 @@ We welcome contributions!
 - Submit pull requests
 - Improve documentation
 
-Open an issue or PR in the [repository](https://github.com/Nigel1992/NLZiet-Kodi-Addon). Join our [Discord](https://discord.gg/UbPRh74PzV) to discuss ideas.
+Open an issue or PR in the [repository](https://github.com/Nigel1992/NLZiet-Kodi-Addon). Join our [Discord](https://discord.gg/9F2NZuydXT) to discuss ideas.

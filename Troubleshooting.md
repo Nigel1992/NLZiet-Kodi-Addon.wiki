@@ -27,4 +27,4 @@
 - Verify source has content type + scraper in Kodi's file manager.
 
 ## Getting help
-Open an issue on [GitHub](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues) with Kodi version, device and a debug log. Join our [Discord](https://discord.gg/UbPRh74PzV).
+Open an issue on [GitHub](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues) with Kodi version, device and a debug log. Join our [Discord](https://discord.gg/9F2NZuydXT).

@@ -13,4 +13,4 @@
 
 ---
 
-[Discord](https://discord.gg/UbPRh74PzV) · [Issues](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues) · [Releases](https://github.com/Nigel1992/NLZiet-Kodi-Addon/releases)
+[Discord](https://discord.gg/9F2NZuydXT) · [Issues](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues) · [Releases](https://github.com/Nigel1992/NLZiet-Kodi-Addon/releases)
