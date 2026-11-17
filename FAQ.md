@@ -1,24 +1,28 @@
-# FAQ & Known Issues
+# ❓ FAQ & Known Issues
 
-## Frequently Asked Questions
+## Frequently asked questions
 
-**Q: Search is not working, is this a bug?**
-A: Search is currently a placeholder and will be implemented in a future update.
+**Q: Is this add-on official?**  
+A: No — unofficial community project, not affiliated with NLZiet.
 
-**Q: Why are there no categories for movies or series?**
-A: Categories will be added in a future release.
+**Q: Do I need an NLZiet subscription?**  
+A: Yes.
 
-**Q: Where is the full EPG guide?**
-A: A full EPG guide is planned but not yet available.
+**Q: Search doesn't return results.**  
+A: Search works across live, series and movies. If empty, check your connection/login and try again.
 
-**Q: The add-on fails to play some streams.**
-A: Ensure you have `inputstream.adaptive` enabled and your NLZiet subscription is active.
+**Q: Why do some streams fail?**  
+A: Enable `inputstream.adaptive`, verify your subscription, and restart Kodi.
 
-**Q: Is this add-on official?**
-A: No, this is an unofficial community project and not affiliated with NLZiet.
+**Q: Trakt scrobbling doesn't work.**  
+A: Install and authorize the official Kodi `script.trakt` add-on.
 
-## Known Issues
-- Search is not functional (placeholder)
-- No categories for movies/series yet
-- Full EPG guide not implemented
-- Some streams may fail if DRM or credentials are missing
+**Q: The library doesn't show my series.**  
+A: Enable library export in settings and wait for the first scan (≈2 minutes after startup). Run Diagnostics if needed.
+
+**Q: I see `NameError: name 'PY' is not defined`.**  
+A: Leftover file from an older release. Do a **clean install** (uninstall, then install v2.0.1+ fresh).
+
+## Known issues
+- Some streams may fail on DRM-restricted devices (L3 vs L1).
+- A few features are still maturing; see [Issues](https://github.com/Nigel1992/NLZiet-Kodi-Addon/issues).

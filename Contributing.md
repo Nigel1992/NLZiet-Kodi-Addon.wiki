@@ -1,9 +1,10 @@
-# Contributing
+# 🤝 Contributing
 
-We welcome contributions! You can help by:
-- Reporting bugs and issues
-- Suggesting features
-- Submitting pull requests
-- Improving documentation
+We welcome contributions!
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) if available, or open an issue to discuss your ideas.
+- Report bugs and issues
+- Suggest features
+- Submit pull requests
+- Improve documentation
+
+Open an issue or PR in the [repository](https://github.com/Nigel1992/NLZiet-Kodi-Addon). Join our [Discord](https://discord.gg/UbPRh74PzV) to discuss ideas.
