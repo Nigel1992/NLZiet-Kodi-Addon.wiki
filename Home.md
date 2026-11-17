@@ -11,15 +11,15 @@
 
 ## 📑 Table of contents
 
-- [Installation](Installation.md) — get up and running (repo or manual zip)
-- [Features](Features.md) — everything the add-on can do
-- [Usage](Usage.md) — browsing, playing, library, widgets
-- [Settings](Settings.md) — every setting explained
-- [Library](Library.md) — Kodi library export & sync
-- [FAQ](FAQ.md) — frequently asked questions
-- [Troubleshooting](Troubleshooting.md) — common problems & fixes
-- [Changelog](Changelog.md) — version history
-- [Contributing](Contributing.md) — how to help
+- [Installation](Installation) — get up and running (repo or manual zip)
+- [Features](Features) — everything the add-on can do
+- [Usage](Usage) — browsing, playing, library, widgets
+- [Settings](Settings) — every setting explained
+- [Library](Library) — Kodi library export & sync
+- [FAQ](FAQ) — frequently asked questions
+- [Troubleshooting](Troubleshooting) — common problems & fixes
+- [Changelog](Changelog) — version history
+- [Contributing](Contributing) — how to help
 
 ---
 
@@ -44,7 +44,7 @@
 2. **Add-ons → Install from zip file** → that source → `repository.nigel1992-*.zip`.
 3. **Add-ons → Install from repository → Nigel1992 Kodi Repository → Video add-ons → NLZiet → Install**.
 
-See the full [Installation guide](Installation.md).
+See the full [Installation guide](Installation).
 
 ---
 
